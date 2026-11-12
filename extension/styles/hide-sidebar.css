@@ -1,8 +1,16 @@
 /* destroy sidebar */
-div[data-testid="sidebarColumn"] {
-  display: none;
+div[data-testid="sidebarColumn"],
+main ~ aside {
+  display: none !important;
 }
-/* time-line size fix */
+/* time-line size & center layout fix */
 main[role="main"] > div {
   width: 600px;
+}
+div:has(> div > main ~ aside) {
+  justify-content: center !important;
+}
+div:has(> main ~ aside) {
+  grid-template-columns: minmax(0, 1fr) !important;
+  max-width: 644px !important;
 }
