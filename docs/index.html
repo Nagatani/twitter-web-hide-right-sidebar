@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twitter(現X)の右サイドバーをなかったことにするやつ — Chrome拡張機能</title>
+  <meta name="description" content="X（旧Twitter）Web版の右サイドバーを非表示にし、ナビゲーションとメインタイムラインを中央に配置してすっきり表示するChrome拡張機能。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Twitter(現X)の右サイドバーをなかったことにするやつ</a>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a href="index.html" class="active">ホーム</a>
+        <a href="support.html">サポート・FAQ</a>
+        <a href="privacy.html">プライバシーポリシー</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <span class="badge">Chrome 拡張機能</span>
+      <h1>Twitter(現X)の右サイドバーをなかったことにするやつ</h1>
+      <p>
+        Web版 X（旧Twitter）の右サイドバー（トレンド、おすすめユーザー、検索ボックス等）を非表示にし、
+        ナビゲーションとメインのタイムラインを画面中央にすっきりと配置するシンプルなChrome拡張機能です。
+      </p>
+      <div class="btn-group">
+        <a class="btn btn-primary" href="https://chrome.google.com/webstore/detail/fgkdnjnodbdbfmbfdgghkllmhdgkilci" target="_blank" rel="noopener noreferrer">
+          Chrome ウェブストアで見る
+        </a>
+        <a class="btn btn-outline" href="support.html">
+          サポート・お問い合わせ
+        </a>
+        <a class="btn btn-outline" href="privacy.html">
+          プライバシーポリシー
+        </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>主な特徴</h2>
+      <ul>
+        <li><strong>右サイドバーの非表示化：</strong> ホームやプロフィール、ポスト詳細画面などで右側のサイドバーを非表示にし、タイムラインに集中できます。</li>
+        <li><strong>中央寄せレイアウト調整：</strong> 右サイドバーを非表示にしたことで生じる余白を調整し、左ナビゲーションとメインコンテンツを自然な位置（画面中央）に配置します。</li>
+        <li><strong>ページに応じた自動切り替え：</strong> ダイレクトメッセージ（<code>/messages</code>）や設定画面（<code>/settings</code>）など、2カラム・詳細表示が必要な画面では自動的にスタイル適用を解除します。</li>
+        <li><strong>プライバシー保護・軽量設計：</strong> ユーザーデータの収集や外部サーバーへの通信は一切行いません。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© Nagatani — Released under the WTFPL License</div>
+    <div>
+      <a href="index.html">ホーム</a> ・
+      <a href="support.html">サポート</a> ・
+      <a href="privacy.html">プライバシーポリシー</a> ・
+      <a href="https://github.com/Nagatani/twitter-web-hide-right-sidebar" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

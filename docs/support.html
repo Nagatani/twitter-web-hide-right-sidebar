@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>サポート・FAQ | Twitter(現X)の右サイドバーをなかったことにするやつ</title>
+  <meta name="description" content="Chrome拡張機能「Twitter(現X)の右サイドバーをなかったことにするやつ」の使い方・よくある質問（FAQ）・不具合報告のご案内。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Twitter(現X)の右サイドバーをなかったことにするやつ</a>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a href="index.html">ホーム</a>
+        <a href="support.html" class="active">サポート・FAQ</a>
+        <a href="privacy.html">プライバシーポリシー</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <span class="badge">Support &amp; FAQ</span>
+      <h1>サポート・よくある質問</h1>
+      <p>
+        Chrome拡張機能「<strong>Twitter(現X)の右サイドバーをなかったことにするやつ</strong>」をご利用いただきありがとうございます。
+        使い方や動作に関するよくある質問、不具合報告の方法をまとめています。
+      </p>
+
+      <h2>使い方</h2>
+      <ol>
+        <li><a href="https://chrome.google.com/webstore/detail/fgkdnjnodbdbfmbfdgghkllmhdgkilci" target="_blank" rel="noopener noreferrer">Chrome ウェブストア</a>から拡張機能をインストールします。</li>
+        <li>Web版 X（<code>https://x.com</code>）を開くと、自動的に右サイドバーが非表示になり、ナビゲーションとタイムラインが画面中央に配置されます。</li>
+        <li>特別な設定作業は不要です。</li>
+      </ol>
+
+      <h2>よくある質問（FAQ）</h2>
+
+      <h3>Q. 右サイドバーが消えないページがあります</h3>
+      <p>
+        画面レイアウトの崩れを防ぐため、以下のパスでは意図的にスタイル適用を除外しています。
+      </p>
+      <ul>
+        <li>トップ・ログイン画面（<code>/</code>）</li>
+        <li>ダイレクトメッセージ（<code>/messages</code>、<code>/i/chat</code> など）</li>
+        <li>設定画面（<code>/settings/*</code>）</li>
+        <li>各種機能ページ（<code>/i/*</code>）および利用規約・プライバシーポリシー（<code>/tos</code>、<code>/privacy</code>）</li>
+      </ul>
+
+      <h3>Q. Xの仕様変更でサイドバーが再び表示されるようになりました</h3>
+      <p>
+        まずブラウザで開いている X のタブを再読み込み（リロード）してください。
+        X 側のUIアップデートによりDOM構造が変更された場合は、拡張機能のアップデートにて対応いたしますので、お手数ですが下記のGitHub Issuesよりご報告いただけますと幸いです。
+      </p>
+
+      <h3>Q. 拡張機能を無効化・アンインストールするには？</h3>
+      <p>
+        Chromeのアドレスバーに <code>chrome://extensions/</code> と入力して拡張機能管理画面を開き、本拡張機能のスイッチをオフにするか、「削除」ボタンを押すことで即座に元の表示へ戻ります。
+      </p>
+
+      <h2>不具合報告・ご要望（お問い合わせ）</h2>
+      <p>
+        バグの報告や改善のご要望は、GitHubリポジトリの Issues にて受け付けております。
+      </p>
+      <div class="btn-group">
+        <a class="btn btn-primary" href="https://github.com/Nagatani/twitter-web-hide-right-sidebar/issues" target="_blank" rel="noopener noreferrer">
+          GitHub Issues で報告する
+        </a>
+        <a class="btn btn-outline" href="https://github.com/Nagatani/twitter-web-hide-right-sidebar" target="_blank" rel="noopener noreferrer">
+          ソースコードを見る (GitHub)
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© Nagatani — Released under the WTFPL License</div>
+    <div>
+      <a href="index.html">ホーム</a> ・
+      <a href="support.html">サポート</a> ・
+      <a href="privacy.html">プライバシーポリシー</a> ・
+      <a href="https://github.com/Nagatani/twitter-web-hide-right-sidebar" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>
