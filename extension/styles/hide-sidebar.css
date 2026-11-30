@@ -9,8 +9,9 @@ main[role="main"] > div {
 }
 div:has(> div > main ~ aside) {
   justify-content: center !important;
+  grid-template-columns: auto minmax(0, var(--x-main-column-width, 600px)) !important;
 }
 div:has(> main ~ aside) {
   grid-template-columns: minmax(0, 1fr) !important;
-  max-width: 644px !important;
+  max-width: var(--x-main-column-width, 600px) !important;
 }
